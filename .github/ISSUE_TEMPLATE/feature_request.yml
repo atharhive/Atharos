@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an app, widget, or theme for Athar OS
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Share your ideas for new OS capabilities or desktop apps.
+  - type: textarea
+    id: app_idea
+    attributes:
+      label: Feature / App Description
+      description: What new app or window capability would you like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: visual_spec
+    attributes:
+      label: Visual Design / Reference
+      description: Links or description of the UI style or behavior.

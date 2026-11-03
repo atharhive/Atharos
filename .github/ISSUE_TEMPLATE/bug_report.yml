@@ -1,0 +1,29 @@
+name: Bug Report
+description: File a bug report for Athar OS
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting an issue with Athar OS!
+  - type: input
+    id: environment
+    attributes:
+      label: Browser & OS
+      placeholder: Chrome 122 on macOS, Firefox on Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: Describe what happened (e.g. window drag freeze, layout glitch).
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open Athar OS
+        2. Launch Terminal window
+        3. Click maximize button
