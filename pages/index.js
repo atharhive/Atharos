@@ -6,9 +6,9 @@ export default function Home() {
     title: "Athar OS",
     description:
       "An interactive desktop-style portfolio experience with applications, tools, media, and games.",
-    author: "Athar OS",
+    author: "Athar",
     themeColor: "#68bcdc",
-    url: "http://localhost:3000",
+    url: "https://www.atharlogs.com/",
     favicon: "/favicon.svg?v=2",
     siteName: "Athar OS",
   };
@@ -20,7 +20,7 @@ export default function Home() {
         <meta name="description" content={data.description} />
         <meta name="author" content={data.author} />
         <meta name="theme-color" content={data.themeColor} />
-        <meta name="robots" content="Index" />
+        <meta name="robots" content="index, follow" />
         <link rel="canonical" href={data.url} />
         <link rel="icon" type="image/svg+xml" href={data.favicon} />
         <link rel="shortcut icon" type="image/svg+xml" href={data.favicon} />

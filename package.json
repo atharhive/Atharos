@@ -11,8 +11,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next build",
-    "export": "next export"
+    "lint": "next build"
   },
   "license": "MIT",
   "description": "A portfolio website that looks and feels like a desktop operating system",

@@ -13,8 +13,8 @@ git clone https://github.com/atharhive/Atharos && cd Atharos && bun install && b
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Framework-Next.js%2014-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/UI-React%2018-61dafb?style=flat-square&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Framework-Next.js%2016-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/UI-React%2019-61dafb?style=flat-square&logo=react&logoColor=black" alt="React">
   <img src="https://img.shields.io/badge/Styling-Tailwind%20CSS-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/Runtime-Bun-f472b6?style=flat-square&logo=bun&logoColor=black" alt="Bun">
   <img src="https://img.shields.io/badge/Maintainer%20SLA-24h%20Response-8b5cf6?style=flat-square" alt="SLA">
